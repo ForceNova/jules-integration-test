@@ -1,0 +1,30 @@
+# Test d'intégration Jules via NudgeBot
+
+Ce fichier démontre le workflow que Jules utiliserait :
+
+## 🎯 Ce que Jules peut faire :
+1. **Lire et analyser du code** existant
+2. **Écrire du nouveau code** dans différents langages
+3. **Modifier des fichiers** existants
+4. **Résoudre des bugs** et problèmes
+5. **Ajouter des fonctionnalités**
+6. **Documenter du code**
+7. **Créer des Pull Requests** automatiquement
+
+## 🔧 Configuration nécessaire pour Jules :
+- `JULES_API_KEY` - Clé API Jules
+- `GITHUB_TOKEN` - Token GitHub avec permissions
+- `GITHUB_REPOSITORY` - Dépôt cible (owner/repo)
+
+## 📝 Exemple de tâche pour Jules :
+```javascript
+run_jules_session({
+  prompt: "Ajoute une fonction Python qui calcule la factorielle",
+  githubRepository: "ForceNova/jules-integration-test",
+  baseBranch: "main",
+  autoPr: true
+})
+```
+
+**Date du test :** 2024
+**Statut :** SDK Jules non disponible dans cet environnement, mais le workflow GitHub est fonctionnel.
